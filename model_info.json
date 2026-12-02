@@ -1,0 +1,924 @@
+{
+  "model": "Random forest",
+  "parameters": {
+    "model__max_depth": 18,
+    "model__min_samples_leaf": 2
+  },
+  "training_rows": 22284,
+  "holdout_rows": 5572,
+  "cv_mae_thb": 659.4988624517523,
+  "holdout_mae_thb": 629.2822835200476,
+  "holdout_baseline_mae_thb": 1016.2418933955491,
+  "improvement_pct": 38.077510127294694,
+  "success_criterion_met": false,
+  "features": [
+    "accommodates",
+    "bedrooms",
+    "beds",
+    "bathrooms_count",
+    "minimum_nights",
+    "neighbourhood_cleansed",
+    "room_type",
+    "property_type"
+  ],
+  "choices": {
+    "neighbourhood_cleansed": [
+      "Bang Bon",
+      "Bang Kapi",
+      "Bang Khae",
+      "Bang Khen",
+      "Bang Kho laen",
+      "Bang Khun thain",
+      "Bang Na",
+      "Bang Phlat",
+      "Bang Rak",
+      "Bang Sue",
+      "Bangkok Noi",
+      "Bangkok Yai",
+      "Bueng Kum",
+      "Chatu Chak",
+      "Chom Thong",
+      "Din Daeng",
+      "Don Mueang",
+      "Dusit",
+      "Huai Khwang",
+      "Khan Na Yao",
+      "Khlong Sam Wa",
+      "Khlong San",
+      "Khlong Toei",
+      "Lak Si",
+      "Lat Krabang",
+      "Lat Phrao",
+      "Min Buri",
+      "Nong Chok",
+      "Nong Khaem",
+      "Parthum Wan",
+      "Phasi Charoen",
+      "Phaya Thai",
+      "Phra Khanong",
+      "Phra Nakhon",
+      "Pom Prap Sattru Phai",
+      "Pra Wet",
+      "Rat Burana",
+      "Ratchathewi",
+      "Sai Mai",
+      "Samphanthawong",
+      "Saphan Sung",
+      "Sathon",
+      "Suanluang",
+      "Taling Chan",
+      "Thawi Watthana",
+      "Thon buri",
+      "Thung khru",
+      "Vadhana",
+      "Wang Thong Lang",
+      "Yan na wa"
+    ],
+    "room_type": [
+      "Entire home/apt",
+      "Hotel room",
+      "Private room",
+      "Shared room"
+    ],
+    "property_type": [
+      "Camper/RV",
+      "Casa particular",
+      "Dome",
+      "Entire bungalow",
+      "Entire cabin",
+      "Entire chalet",
+      "Entire condo",
+      "Entire cottage",
+      "Entire guest suite",
+      "Entire guesthouse",
+      "Entire home",
+      "Entire home/apt",
+      "Entire loft",
+      "Entire place",
+      "Entire rental unit",
+      "Entire serviced apartment",
+      "Entire townhouse",
+      "Entire vacation home",
+      "Entire villa",
+      "Hut",
+      "Private room",
+      "Private room in bed and breakfast",
+      "Private room in cabin",
+      "Private room in casa particular",
+      "Private room in condo",
+      "Private room in cottage",
+      "Private room in dome",
+      "Private room in earthen home",
+      "Private room in farm stay",
+      "Private room in guest suite",
+      "Private room in guesthouse",
+      "Private room in home",
+      "Private room in hostel",
+      "Private room in houseboat",
+      "Private room in kezhan",
+      "Private room in loft",
+      "Private room in minsu",
+      "Private room in nature lodge",
+      "Private room in rental unit",
+      "Private room in resort",
+      "Private room in serviced apartment",
+      "Private room in shipping container",
+      "Private room in tiny home",
+      "Private room in tower",
+      "Private room in townhouse",
+      "Private room in treehouse",
+      "Private room in vacation home",
+      "Private room in villa",
+      "Private room in yurt",
+      "Room in aparthotel",
+      "Room in bed and breakfast",
+      "Room in boutique hotel",
+      "Room in hostel",
+      "Room in hotel",
+      "Room in serviced apartment",
+      "Shared room",
+      "Shared room in bed and breakfast",
+      "Shared room in boutique hotel",
+      "Shared room in dome",
+      "Shared room in guesthouse",
+      "Shared room in home",
+      "Shared room in hostel",
+      "Shared room in hotel",
+      "Shared room in rental unit",
+      "Shared room in serviced apartment",
+      "Shared room in townhouse",
+      "Shipping container",
+      "Tiny home",
+      "Tower",
+      "Treehouse"
+    ]
+  },
+  "numeric_limits": {
+    "accommodates": [
+      1.0,
+      16.0
+    ],
+    "bedrooms": [
+      0.0,
+      50.0
+    ],
+    "beds": [
+      1.0,
+      60.0
+    ],
+    "bathrooms_count": [
+      0.0,
+      50.0
+    ],
+    "minimum_nights": [
+      1.0,
+      365.0
+    ]
+  },
+  "room_medians": {
+    "Entire home/apt": 1719.925,
+    "Hotel room": 1935.2,
+    "Private room": 1334.0,
+    "Shared room": 436.0
+  },
+  "local_medians": [
+    {
+      "neighbourhood_cleansed": "Bang Kapi",
+      "room_type": "Entire home/apt",
+      "count": 363,
+      "median": 1100.0
+    },
+    {
+      "neighbourhood_cleansed": "Bang Kapi",
+      "room_type": "Private room",
+      "count": 124,
+      "median": 947.335
+    },
+    {
+      "neighbourhood_cleansed": "Bang Khae",
+      "room_type": "Entire home/apt",
+      "count": 18,
+      "median": 1055.745
+    },
+    {
+      "neighbourhood_cleansed": "Bang Khae",
+      "room_type": "Private room",
+      "count": 34,
+      "median": 1016.5
+    },
+    {
+      "neighbourhood_cleansed": "Bang Khen",
+      "room_type": "Entire home/apt",
+      "count": 62,
+      "median": 1530.795
+    },
+    {
+      "neighbourhood_cleansed": "Bang Khen",
+      "room_type": "Private room",
+      "count": 64,
+      "median": 723.0
+    },
+    {
+      "neighbourhood_cleansed": "Bang Kho laen",
+      "room_type": "Entire home/apt",
+      "count": 99,
+      "median": 1260.8
+    },
+    {
+      "neighbourhood_cleansed": "Bang Kho laen",
+      "room_type": "Private room",
+      "count": 64,
+      "median": 1470.9499999999998
+    },
+    {
+      "neighbourhood_cleansed": "Bang Na",
+      "room_type": "Entire home/apt",
+      "count": 455,
+      "median": 983.99
+    },
+    {
+      "neighbourhood_cleansed": "Bang Na",
+      "room_type": "Private room",
+      "count": 187,
+      "median": 1065.5
+    },
+    {
+      "neighbourhood_cleansed": "Bang Phlat",
+      "room_type": "Entire home/apt",
+      "count": 216,
+      "median": 696.9
+    },
+    {
+      "neighbourhood_cleansed": "Bang Phlat",
+      "room_type": "Private room",
+      "count": 138,
+      "median": 1142.0
+    },
+    {
+      "neighbourhood_cleansed": "Bang Rak",
+      "room_type": "Entire home/apt",
+      "count": 472,
+      "median": 2441.0299999999997
+    },
+    {
+      "neighbourhood_cleansed": "Bang Rak",
+      "room_type": "Hotel room",
+      "count": 35,
+      "median": 2160.0
+    },
+    {
+      "neighbourhood_cleansed": "Bang Rak",
+      "room_type": "Private room",
+      "count": 292,
+      "median": 1457.38
+    },
+    {
+      "neighbourhood_cleansed": "Bang Rak",
+      "room_type": "Shared room",
+      "count": 21,
+      "median": 440.0
+    },
+    {
+      "neighbourhood_cleansed": "Bang Sue",
+      "room_type": "Entire home/apt",
+      "count": 285,
+      "median": 969.74
+    },
+    {
+      "neighbourhood_cleansed": "Bang Sue",
+      "room_type": "Private room",
+      "count": 58,
+      "median": 1096.7150000000001
+    },
+    {
+      "neighbourhood_cleansed": "Bangkok Noi",
+      "room_type": "Entire home/apt",
+      "count": 52,
+      "median": 1263.25
+    },
+    {
+      "neighbourhood_cleansed": "Bangkok Noi",
+      "room_type": "Private room",
+      "count": 105,
+      "median": 1120.0
+    },
+    {
+      "neighbourhood_cleansed": "Bangkok Noi",
+      "room_type": "Shared room",
+      "count": 14,
+      "median": 412.5
+    },
+    {
+      "neighbourhood_cleansed": "Bangkok Yai",
+      "room_type": "Entire home/apt",
+      "count": 54,
+      "median": 2168.6
+    },
+    {
+      "neighbourhood_cleansed": "Bangkok Yai",
+      "room_type": "Private room",
+      "count": 69,
+      "median": 1200.0
+    },
+    {
+      "neighbourhood_cleansed": "Bueng Kum",
+      "room_type": "Entire home/apt",
+      "count": 30,
+      "median": 2024.6
+    },
+    {
+      "neighbourhood_cleansed": "Bueng Kum",
+      "room_type": "Private room",
+      "count": 164,
+      "median": 1860.0
+    },
+    {
+      "neighbourhood_cleansed": "Chatu Chak",
+      "room_type": "Entire home/apt",
+      "count": 352,
+      "median": 1326.245
+    },
+    {
+      "neighbourhood_cleansed": "Chatu Chak",
+      "room_type": "Private room",
+      "count": 272,
+      "median": 1279.525
+    },
+    {
+      "neighbourhood_cleansed": "Chatu Chak",
+      "room_type": "Shared room",
+      "count": 17,
+      "median": 436.0
+    },
+    {
+      "neighbourhood_cleansed": "Chom Thong",
+      "room_type": "Entire home/apt",
+      "count": 30,
+      "median": 1103.625
+    },
+    {
+      "neighbourhood_cleansed": "Chom Thong",
+      "room_type": "Private room",
+      "count": 15,
+      "median": 960.0
+    },
+    {
+      "neighbourhood_cleansed": "Din Daeng",
+      "room_type": "Entire home/apt",
+      "count": 264,
+      "median": 1435.5700000000002
+    },
+    {
+      "neighbourhood_cleansed": "Din Daeng",
+      "room_type": "Private room",
+      "count": 180,
+      "median": 1177.01
+    },
+    {
+      "neighbourhood_cleansed": "Din Daeng",
+      "room_type": "Shared room",
+      "count": 14,
+      "median": 429.0
+    },
+    {
+      "neighbourhood_cleansed": "Don Mueang",
+      "room_type": "Entire home/apt",
+      "count": 60,
+      "median": 1985.1
+    },
+    {
+      "neighbourhood_cleansed": "Don Mueang",
+      "room_type": "Private room",
+      "count": 138,
+      "median": 831.8
+    },
+    {
+      "neighbourhood_cleansed": "Dusit",
+      "room_type": "Entire home/apt",
+      "count": 10,
+      "median": 2369.0
+    },
+    {
+      "neighbourhood_cleansed": "Dusit",
+      "room_type": "Private room",
+      "count": 63,
+      "median": 1035.0
+    },
+    {
+      "neighbourhood_cleansed": "Huai Khwang",
+      "room_type": "Entire home/apt",
+      "count": 2655,
+      "median": 1720.0
+    },
+    {
+      "neighbourhood_cleansed": "Huai Khwang",
+      "room_type": "Hotel room",
+      "count": 12,
+      "median": 10000.0
+    },
+    {
+      "neighbourhood_cleansed": "Huai Khwang",
+      "room_type": "Private room",
+      "count": 369,
+      "median": 1350.0
+    },
+    {
+      "neighbourhood_cleansed": "Khan Na Yao",
+      "room_type": "Entire home/apt",
+      "count": 30,
+      "median": 1250.335
+    },
+    {
+      "neighbourhood_cleansed": "Khan Na Yao",
+      "room_type": "Private room",
+      "count": 28,
+      "median": 1043.2
+    },
+    {
+      "neighbourhood_cleansed": "Khlong Sam Wa",
+      "room_type": "Private room",
+      "count": 13,
+      "median": 750.0
+    },
+    {
+      "neighbourhood_cleansed": "Khlong San",
+      "room_type": "Entire home/apt",
+      "count": 355,
+      "median": 1264.47
+    },
+    {
+      "neighbourhood_cleansed": "Khlong San",
+      "room_type": "Hotel room",
+      "count": 13,
+      "median": 2670.0
+    },
+    {
+      "neighbourhood_cleansed": "Khlong San",
+      "room_type": "Private room",
+      "count": 188,
+      "median": 1450.0
+    },
+    {
+      "neighbourhood_cleansed": "Khlong Toei",
+      "room_type": "Entire home/apt",
+      "count": 2153,
+      "median": 2011.64
+    },
+    {
+      "neighbourhood_cleansed": "Khlong Toei",
+      "room_type": "Hotel room",
+      "count": 15,
+      "median": 2376.0
+    },
+    {
+      "neighbourhood_cleansed": "Khlong Toei",
+      "room_type": "Private room",
+      "count": 553,
+      "median": 1434.07
+    },
+    {
+      "neighbourhood_cleansed": "Khlong Toei",
+      "room_type": "Shared room",
+      "count": 31,
+      "median": 429.0
+    },
+    {
+      "neighbourhood_cleansed": "Lak Si",
+      "room_type": "Entire home/apt",
+      "count": 56,
+      "median": 1085.0
+    },
+    {
+      "neighbourhood_cleansed": "Lak Si",
+      "room_type": "Private room",
+      "count": 61,
+      "median": 950.0
+    },
+    {
+      "neighbourhood_cleansed": "Lat Krabang",
+      "room_type": "Entire home/apt",
+      "count": 70,
+      "median": 1797.0
+    },
+    {
+      "neighbourhood_cleansed": "Lat Krabang",
+      "room_type": "Private room",
+      "count": 137,
+      "median": 1242.0
+    },
+    {
+      "neighbourhood_cleansed": "Lat Phrao",
+      "room_type": "Entire home/apt",
+      "count": 22,
+      "median": 2987.0
+    },
+    {
+      "neighbourhood_cleansed": "Lat Phrao",
+      "room_type": "Private room",
+      "count": 36,
+      "median": 1015.395
+    },
+    {
+      "neighbourhood_cleansed": "Min Buri",
+      "room_type": "Entire home/apt",
+      "count": 16,
+      "median": 1784.75
+    },
+    {
+      "neighbourhood_cleansed": "Min Buri",
+      "room_type": "Private room",
+      "count": 49,
+      "median": 1022.62
+    },
+    {
+      "neighbourhood_cleansed": "Nong Chok",
+      "room_type": "Private room",
+      "count": 12,
+      "median": 720.0
+    },
+    {
+      "neighbourhood_cleansed": "Parthum Wan",
+      "room_type": "Entire home/apt",
+      "count": 317,
+      "median": 2700.7
+    },
+    {
+      "neighbourhood_cleansed": "Parthum Wan",
+      "room_type": "Hotel room",
+      "count": 19,
+      "median": 2869.0
+    },
+    {
+      "neighbourhood_cleansed": "Parthum Wan",
+      "room_type": "Private room",
+      "count": 154,
+      "median": 2020.5
+    },
+    {
+      "neighbourhood_cleansed": "Phasi Charoen",
+      "room_type": "Entire home/apt",
+      "count": 80,
+      "median": 1108.355
+    },
+    {
+      "neighbourhood_cleansed": "Phasi Charoen",
+      "room_type": "Private room",
+      "count": 55,
+      "median": 1105.2
+    },
+    {
+      "neighbourhood_cleansed": "Phaya Thai",
+      "room_type": "Entire home/apt",
+      "count": 232,
+      "median": 1768.385
+    },
+    {
+      "neighbourhood_cleansed": "Phaya Thai",
+      "room_type": "Private room",
+      "count": 159,
+      "median": 1268.0
+    },
+    {
+      "neighbourhood_cleansed": "Phra Khanong",
+      "room_type": "Entire home/apt",
+      "count": 609,
+      "median": 1546.67
+    },
+    {
+      "neighbourhood_cleansed": "Phra Khanong",
+      "room_type": "Private room",
+      "count": 212,
+      "median": 1192.6100000000001
+    },
+    {
+      "neighbourhood_cleansed": "Phra Nakhon",
+      "room_type": "Entire home/apt",
+      "count": 102,
+      "median": 2823.5
+    },
+    {
+      "neighbourhood_cleansed": "Phra Nakhon",
+      "room_type": "Hotel room",
+      "count": 28,
+      "median": 1252.8
+    },
+    {
+      "neighbourhood_cleansed": "Phra Nakhon",
+      "room_type": "Private room",
+      "count": 635,
+      "median": 1300.0
+    },
+    {
+      "neighbourhood_cleansed": "Phra Nakhon",
+      "room_type": "Shared room",
+      "count": 90,
+      "median": 352.33000000000004
+    },
+    {
+      "neighbourhood_cleansed": "Pom Prap Sattru Phai",
+      "room_type": "Entire home/apt",
+      "count": 90,
+      "median": 1661.0
+    },
+    {
+      "neighbourhood_cleansed": "Pom Prap Sattru Phai",
+      "room_type": "Private room",
+      "count": 99,
+      "median": 1551.47
+    },
+    {
+      "neighbourhood_cleansed": "Pra Wet",
+      "room_type": "Entire home/apt",
+      "count": 68,
+      "median": 1928.02
+    },
+    {
+      "neighbourhood_cleansed": "Pra Wet",
+      "room_type": "Private room",
+      "count": 90,
+      "median": 981.0
+    },
+    {
+      "neighbourhood_cleansed": "Rat Burana",
+      "room_type": "Entire home/apt",
+      "count": 28,
+      "median": 1213.9299999999998
+    },
+    {
+      "neighbourhood_cleansed": "Rat Burana",
+      "room_type": "Private room",
+      "count": 14,
+      "median": 1105.145
+    },
+    {
+      "neighbourhood_cleansed": "Ratchathewi",
+      "room_type": "Entire home/apt",
+      "count": 847,
+      "median": 1830.4
+    },
+    {
+      "neighbourhood_cleansed": "Ratchathewi",
+      "room_type": "Hotel room",
+      "count": 25,
+      "median": 1300.0
+    },
+    {
+      "neighbourhood_cleansed": "Ratchathewi",
+      "room_type": "Private room",
+      "count": 400,
+      "median": 1682.0
+    },
+    {
+      "neighbourhood_cleansed": "Ratchathewi",
+      "room_type": "Shared room",
+      "count": 32,
+      "median": 503.0
+    },
+    {
+      "neighbourhood_cleansed": "Sai Mai",
+      "room_type": "Entire home/apt",
+      "count": 26,
+      "median": 1923.22
+    },
+    {
+      "neighbourhood_cleansed": "Sai Mai",
+      "room_type": "Private room",
+      "count": 27,
+      "median": 685.0
+    },
+    {
+      "neighbourhood_cleansed": "Samphanthawong",
+      "room_type": "Entire home/apt",
+      "count": 92,
+      "median": 2727.75
+    },
+    {
+      "neighbourhood_cleansed": "Samphanthawong",
+      "room_type": "Private room",
+      "count": 139,
+      "median": 1899.0
+    },
+    {
+      "neighbourhood_cleansed": "Samphanthawong",
+      "room_type": "Shared room",
+      "count": 16,
+      "median": 588.0
+    },
+    {
+      "neighbourhood_cleansed": "Saphan Sung",
+      "room_type": "Entire home/apt",
+      "count": 27,
+      "median": 1543.28
+    },
+    {
+      "neighbourhood_cleansed": "Saphan Sung",
+      "room_type": "Private room",
+      "count": 48,
+      "median": 414.70500000000004
+    },
+    {
+      "neighbourhood_cleansed": "Sathon",
+      "room_type": "Entire home/apt",
+      "count": 607,
+      "median": 1453.0
+    },
+    {
+      "neighbourhood_cleansed": "Sathon",
+      "room_type": "Private room",
+      "count": 320,
+      "median": 1207.0
+    },
+    {
+      "neighbourhood_cleansed": "Sathon",
+      "room_type": "Shared room",
+      "count": 25,
+      "median": 378.0
+    },
+    {
+      "neighbourhood_cleansed": "Suanluang",
+      "room_type": "Entire home/apt",
+      "count": 427,
+      "median": 977.1
+    },
+    {
+      "neighbourhood_cleansed": "Suanluang",
+      "room_type": "Private room",
+      "count": 167,
+      "median": 1162.01
+    },
+    {
+      "neighbourhood_cleansed": "Taling Chan",
+      "room_type": "Entire home/apt",
+      "count": 18,
+      "median": 1563.5
+    },
+    {
+      "neighbourhood_cleansed": "Taling Chan",
+      "room_type": "Private room",
+      "count": 23,
+      "median": 1700.0
+    },
+    {
+      "neighbourhood_cleansed": "Thawi Watthana",
+      "room_type": "Private room",
+      "count": 14,
+      "median": 1428.0
+    },
+    {
+      "neighbourhood_cleansed": "Thon buri",
+      "room_type": "Entire home/apt",
+      "count": 324,
+      "median": 880.71
+    },
+    {
+      "neighbourhood_cleansed": "Thon buri",
+      "room_type": "Private room",
+      "count": 98,
+      "median": 1100.0
+    },
+    {
+      "neighbourhood_cleansed": "Thung khru",
+      "room_type": "Private room",
+      "count": 18,
+      "median": 945.4300000000001
+    },
+    {
+      "neighbourhood_cleansed": "Vadhana",
+      "room_type": "Entire home/apt",
+      "count": 2456,
+      "median": 2250.0
+    },
+    {
+      "neighbourhood_cleansed": "Vadhana",
+      "room_type": "Hotel room",
+      "count": 18,
+      "median": 1750.0
+    },
+    {
+      "neighbourhood_cleansed": "Vadhana",
+      "room_type": "Private room",
+      "count": 624,
+      "median": 1854.7350000000001
+    },
+    {
+      "neighbourhood_cleansed": "Vadhana",
+      "room_type": "Shared room",
+      "count": 32,
+      "median": 610.0
+    },
+    {
+      "neighbourhood_cleansed": "Wang Thong Lang",
+      "room_type": "Entire home/apt",
+      "count": 63,
+      "median": 1096.0
+    },
+    {
+      "neighbourhood_cleansed": "Wang Thong Lang",
+      "room_type": "Private room",
+      "count": 55,
+      "median": 1299.0
+    },
+    {
+      "neighbourhood_cleansed": "Yan na wa",
+      "room_type": "Entire home/apt",
+      "count": 215,
+      "median": 1124.07
+    },
+    {
+      "neighbourhood_cleansed": "Yan na wa",
+      "room_type": "Private room",
+      "count": 93,
+      "median": 990.0
+    }
+  ],
+  "training_median_thb": 1583.08,
+  "source": "https://data.insideairbnb.com/thailand/central-thailand/bangkok/2026-09-22/data/listings.csv.gz",
+  "scope_thb": [
+    300,
+    10000
+  ],
+  "sklearn_version": "1.8.0",
+  "python_version": "3.13.5",
+  "feature_importance": [
+    {
+      "feature": "neighbourhood_cleansed",
+      "MAE increase (THB)": 271.46924473455675
+    },
+    {
+      "feature": "accommodates",
+      "MAE increase (THB)": 269.46432474173196
+    },
+    {
+      "feature": "minimum_nights",
+      "MAE increase (THB)": 203.57180167239892
+    },
+    {
+      "feature": "bedrooms",
+      "MAE increase (THB)": 198.37736125053064
+    },
+    {
+      "feature": "property_type",
+      "MAE increase (THB)": 101.06477857816128
+    },
+    {
+      "feature": "bathrooms_count",
+      "MAE increase (THB)": 95.04597057213626
+    },
+    {
+      "feature": "room_type",
+      "MAE increase (THB)": 61.86590144066372
+    },
+    {
+      "feature": "beds",
+      "MAE increase (THB)": 56.628626959420366
+    }
+  ],
+  "holdout_group_mae": [
+    {
+      "room_type": "Entire home/apt",
+      "count": 3761,
+      "mean": 591.6635715898678
+    },
+    {
+      "room_type": "Hotel room",
+      "count": 55,
+      "mean": 1123.3149839149307
+    },
+    {
+      "room_type": "Private room",
+      "count": 1645,
+      "mean": 725.6327816837106
+    },
+    {
+      "room_type": "Shared room",
+      "count": 111,
+      "mean": 231.22469404673416
+    }
+  ],
+  "cv_comparison": [
+    {
+      "Model": "Random forest",
+      "CV MAE mean (THB)": 662.89,
+      "CV MAE SD (THB)": 12.19,
+      "Fold MAEs (THB)": "673.5, 666.2, 656.0, 642.8, 675.9"
+    },
+    {
+      "Model": "Histogram gradient boosting",
+      "CV MAE mean (THB)": 686.96,
+      "CV MAE SD (THB)": 12.94,
+      "Fold MAEs (THB)": "701.6, 689.8, 675.2, 668.9, 699.3"
+    },
+    {
+      "Model": "Ridge regression",
+      "CV MAE mean (THB)": 773.6,
+      "CV MAE SD (THB)": 13.6,
+      "Fold MAEs (THB)": "792.4, 772.3, 769.7, 751.6, 782.0"
+    },
+    {
+      "Model": "Dummy (median)",
+      "CV MAE mean (THB)": 1027.08,
+      "CV MAE SD (THB)": 12.44,
+      "Fold MAEs (THB)": "1046.4, 1025.1, 1007.4, 1026.1, 1030.4"
+    }
+  ]
+}
