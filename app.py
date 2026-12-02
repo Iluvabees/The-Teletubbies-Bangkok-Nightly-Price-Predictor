@@ -109,6 +109,7 @@ CSS = """
 .estimate-value span {font-size:15px; letter-spacing:0; font-weight:500; color:#52717a;}
 .estimate-location {font-size:14px; color:#214653; font-weight:650;}
 .estimate-note {font-size:12px; color:#526d76; margin-top:12px; line-height:1.55;}
+.comparison-heading {font-size:14px; font-weight:700; color:#214653; margin:6px 0 0;}
 #comparison-plot {border:0 !important; background:white !important;}
 #scenarios {gap:8px !important;}
 .scenario-button {background:#f4f8fb !important; border:1px solid #dbe5ed !important; color:#214653 !important; border-radius:10px !important; font-size:12px !important; white-space:normal !important; min-height:44px;}
@@ -173,7 +174,8 @@ with gr.Blocks(title='Bangkok Airbnb Nightly Price Predictor', analytics_enabled
         with gr.Column(scale=6, min_width=320, elem_classes=['panel']):
             gr.HTML('<div class="section-kicker">02 / YOUR ESTIMATE</div><div class="section-heading">Price benchmark</div><div class="section-desc">Compare your estimate with advertised listing prices.</div>')
             result = gr.HTML('<div class="estimate-card"><div class="eyebrow">ESTIMATED NIGHTLY PRICE</div><div class="estimate-value">฿—<span> / night</span></div><div class="estimate-note">Select Estimate nightly price to calculate your benchmark.</div></div>', elem_id='result-html')
-            chart = gr.Plot(label='Compare advertised prices', elem_id='comparison-plot')
+            gr.HTML('<div class="comparison-heading">Compare advertised prices</div>')
+            chart = gr.Plot(show_label=False, elem_id='comparison-plot')
             gr.HTML('<div class="notice"><strong>Use as a starting point.</strong> This is an estimate of an advertised nightly price, not a guaranteed booking price or revenue forecast.</div>')
     inputs = [area, room, prop, guests, bedrooms, beds, baths, stay]
     submit.click(on_predict, inputs, [result, chart])
